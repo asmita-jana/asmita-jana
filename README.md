@@ -1,6 +1,4 @@
 
-# Hi, I'm Asmita! 👋
-
 ## ⌘ My Projects
 
 ### 🪐 [Kepler Exoplanet Detection](https://github.com/asmita-jana/kepler-exoplanet-detection)
