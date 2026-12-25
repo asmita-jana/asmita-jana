@@ -27,7 +27,7 @@ An end-to-end machine learning project that analyses clinical health indicators 
 
 <div align="center">
 
-### Anyways, enjoy Sephiroth's final duel in FFVII: Advent Children.
+### Anyways, enjoy Sephiroth's final duel in FFVII: Advent Children here:
 
 <img src="./sephiroth.gif" width="100%" alt="Sephiroth - Final Fantasy VII Advent Children" />
 
