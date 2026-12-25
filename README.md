@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**asmita-jana/asmita-jana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Asmita! 👋
 
-Here are some ideas to get you started:
+## ⌘ My Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🪐 [Kepler Exoplanet Detection](https://github.com/asmita-jana/kepler-exoplanet-detection)
+
+A machine learning and deep learning project exploring the classification of exoplanet signals using NASA Kepler stellar brightness time-series data.
+
+**Tech Stack:** 
+`Python` `NumPy` `Pandas` `Matplotlib` `Scikit-learn` `TensorFlow` `Keras` `Joblib` `Jupyter Notebook` `Kaggle`
+
+**Models:** Random Forest Classifier, 1D Convolutional Neural Network (CNN).
+
+---
+
+### ❤️ [Heart Disease Prediction](https://github.com/asmita-jana/heart-disease-prediction)
+
+An end-to-end machine learning project that analyses clinical health indicators to predict the presence or absence of heart disease.
+
+**Tech Stack:** 
+`Python` `Pandas` `NumPy` `SciPy` `Scikit-learn` `XGBoost` `Matplotlib` `Seaborn` `SHAP` `Joblib` `Streamlit` `Pytest`
+
+**Models:** Random Forest Classifier, XGBoost Classifier.
+
+---
+
+<div align="center">
+
+### Anyways, enjoy Sephiroth's final duel in FFVII: Advent Children.
+
+<img src="./sephiroth.gif" width="100%" alt="Sephiroth - Final Fantasy VII Advent Children" />
+
+<br/>
+
+<img src="./I_Will_Never_Be_a_Memory.gif" width="45%" alt="I Will Never Be a Memory" />
+
+</div>
